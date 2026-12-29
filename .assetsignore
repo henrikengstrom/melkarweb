@@ -1,0 +1,12 @@
+# Files in this folder that Cloudflare must not publish (same syntax as .gitignore)
+.git
+.gitignore
+.assetsignore
+.wrangler
+.claude
+.dev.vars*
+.env*
+.DS_Store
+node_modules
+wrangler.jsonc
+README.md
