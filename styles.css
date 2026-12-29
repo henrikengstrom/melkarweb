@@ -351,6 +351,11 @@ em { font-style: italic; }
   max-width: 58ch;
 }
 
+/* Products without a site yet end on the description */
+.product-desc:last-child { margin-bottom: 0; }
+
+.product-desc sub { font-size: 0.7em; line-height: 0; }
+
 .product-link {
   text-decoration: none;
   font-weight: 500;
