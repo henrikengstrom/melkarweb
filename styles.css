@@ -389,20 +389,15 @@ em { font-style: italic; }
 
 .person { display: flex; gap: 1.5rem; }
 
-.monogram {
-  flex: 0 0 auto;
-  width: 72px;
-  height: 72px;
+.person picture { flex: 0 0 auto; }
+
+.portrait {
+  display: block;
+  width: 96px;
+  height: 96px;
   border-radius: 50%;
-  display: grid;
-  place-items: center;
-  font-family: var(--serif);
-  font-weight: 500;
-  font-size: 1.5rem;
-  color: var(--evergreen);
-  background: var(--ivory);
-  border: 1px solid var(--evergreen);
-  letter-spacing: 0.02em;
+  object-fit: cover;
+  border: 1px solid var(--hairline);
 }
 
 .person-name {
